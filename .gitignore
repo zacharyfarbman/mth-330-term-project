@@ -1,0 +1,8 @@
+# Jupyter autosave copies
+.ipynb_checkpoints/
+
+# Python bytecode cache
+__pycache__/
+
+# macOS Finder metadata
+.DS_Store
