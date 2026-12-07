@@ -2,11 +2,11 @@
 risk aversion (lambda) and their effect on the preferred sale duration T*.
 
 Run from the repository root:
-    python3 zach/checkpoint-2-analysis.py
+    python3 checkpoints/checkpoint-2/checkpoint-2-analysis.py
 
 Outputs:
     - symbolic results and a comparison table printed to the terminal
-    - zach/checkpoint-2-sensitivity.svg (figure used in checkpoint-2.typ)
+    - checkpoints/checkpoint-2/checkpoint-2-sensitivity.svg (figure used in checkpoint-2.typ)
 """
 
 from pathlib import Path
