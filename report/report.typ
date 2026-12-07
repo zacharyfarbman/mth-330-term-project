@@ -89,7 +89,6 @@ print(sp.simplify(sp.diff(J, T, 2)).is_positive)     # True: J'' > 0
 *Simulation.* The outline asks us to simulate; our checkpoints did not plan one, so we kept it simple. _Simulation 1_ runs the sale in $0.1$-minute steps, paying $eta v^2 Delta t$ in impact and $lambda sigma^2 x^2 Delta t$ in risk each step, for every whole-minute duration from $5$ to $240$, and finds the cheapest without calculus. _Simulation 2_ starts the price at an illustrative \$50, moves it by a random step of size $sigma sqrt(Delta t)$ each step, and sells $v Delta t$ shares at that price minus $eta v$. With seed $330$, it runs 4,000 sales at each of $T = 30$, $60$ and $120$ minutes and records each sale's _shortfall_ below $Q$ times the starting price. The model predicts a mean shortfall equal to the impact cost and $lambda$ times its variance equal to the risk penalty.
 
 #figure(
-  placement: auto,
   table(
     columns: (1.15fr, 1fr, 1.25fr),
     align: left,
@@ -154,7 +153,6 @@ print(sp.simplify(sp.diff(J, T, 2)).is_positive)     # True: J'' > 0
 *Near a limit.* As Checkpoint 2 anticipated, clipping can hide the ranking. At $sigma = 0.55$, $T^* = 5.45$ minutes; a $10%$ rise in $sigma$ gives $4.96$ (clipped to $5$) and in $lambda$ gives $5.20$, but from $25%$ both are pinned at $T_("min")$. The limit's cost still differs: at $+100%$, $J(T_("min"))$ exceeds the unrestricted minimum by \$41,666.67 when $sigma$ rises but \$5,269.84 when $lambda$ rises.
 
 #figure(
-  placement: auto,
   image("fig-simulation.svg", width: 92%),
   caption: [(a) Simulation 1: simulated scores (every fifth duration) on the formula $J(T)$. (b) Simulation 2: shortfalls of $"4,000"$ random-price sales per duration; dashed lines mark the means.],
 )
