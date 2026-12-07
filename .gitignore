@@ -3,6 +3,19 @@
 
 # Python bytecode cache
 __pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Test and build artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
 
 # macOS Finder metadata
 .DS_Store
